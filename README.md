@@ -41,6 +41,10 @@ Languages: R, Python, Bash
 
 Tools: QIIME2, VSEARCH, Minimap2, NanoPlot, etc.
 
+## 📁 Repository Structure
+
+```
+pediatric-exercise-microbiome-ont-ml/
 ├── data/
 │   ├── raw/                 # Raw FASTQ files (not uploaded, SRA link provided)
 │   ├── processed/           # Processed feature tables, taxonomy files
@@ -49,10 +53,14 @@ Tools: QIIME2, VSEARCH, Minimap2, NanoPlot, etc.
 │   ├── 01_epi2me_analysis.Rmd
 │   ├── 02_metontiime_analysis.ipynb
 │   ├── 03_proname_processing.sh
-│   ├── 04_ml_analysis_shap.ipynb  # Machine Learning & SHAP analysis
+│   ├── 04_ml_analysis_shap.ipynb
 │   └── 05_functional_annotation.Rmd
 ├── results/
 │   ├── figures/             # All generated plots and figures
 │   └── tables/              # Statistical results, ML feature importance
 ├── scripts/                 # Helper scripts and functions
-└── thesis_draft.pdf         # The complete written thesis
+├── docs/                    # Thesis text and related documents
+│   └── thesis_draft.pdf
+├── README.md
+└── environment.yml          # Conda environment for reproducibility
+```
